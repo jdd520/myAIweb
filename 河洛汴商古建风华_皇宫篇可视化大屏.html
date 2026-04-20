@@ -1,0 +1,2408 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>河洛汴商古建风华_皇宫篇可视化大屏</title>
+                <script type="text/javascript" src="https://assets.pyecharts.org/assets/v6/echarts.min.js"></script>
+            <script type="text/javascript" src="https://assets.pyecharts.org/assets/v6/themes/macarons.js"></script>
+            <script type="text/javascript" src="https://assets.pyecharts.org/assets/v6/jquery.min.js"></script>
+            <script type="text/javascript" src="https://assets.pyecharts.org/assets/v6/jquery-ui.min.js"></script>
+            <script type="text/javascript" src="https://assets.pyecharts.org/assets/v6/ResizeSensor.js"></script>
+
+            <link rel="stylesheet" href="https://assets.pyecharts.org/assets/v6/myAIweb/jquery-ui.css">
+
+</head>
+<body >
+    <style>.box {  } </style>
+        <button onclick="downloadCfg()">Save Config</button>
+    <div class="box">
+                <div id="b7a457d825dd44919cea8ac6467b7b63" class="chart-container" style="width:1400px; height:700px; "></div>
+    <script>
+        var chart_b7a457d825dd44919cea8ac6467b7b63 = echarts.init(
+            document.getElementById('b7a457d825dd44919cea8ac6467b7b63'), 'macarons', {renderer: 'canvas', locale: 'ZH'});
+        var option_b7a457d825dd44919cea8ac6467b7b63 = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "series": [
+        {
+            "type": "radar",
+            "name": "\u4e8c\u91cc\u5934\u590f\u90fd",
+            "data": [
+                [
+                    3,
+                    4,
+                    5,
+                    3,
+                    2,
+                    3,
+                    5
+                ]
+            ],
+            "label": {
+                "show": true,
+                "margin": 8,
+                "richInheritPlainLabel": true,
+                "valueAnimation": false
+            },
+            "selectedMode": false,
+            "zlevel": 0,
+            "z": 2,
+            "itemStyle": {
+                "normal": {
+                    "color": "#CD853F"
+                }
+            },
+            "lineStyle": {
+                "show": false
+            },
+            "areaStyle": {
+                "opacity": 0.3
+            }
+        },
+        {
+            "type": "radar",
+            "name": "\u6c49\u9b4f\u6d1b\u9633\u57ce",
+            "data": [
+                [
+                    7,
+                    7,
+                    7,
+                    8,
+                    7,
+                    6,
+                    8
+                ]
+            ],
+            "label": {
+                "show": true,
+                "margin": 8,
+                "richInheritPlainLabel": true,
+                "valueAnimation": false
+            },
+            "selectedMode": false,
+            "zlevel": 0,
+            "z": 2,
+            "itemStyle": {
+                "normal": {
+                    "color": "#4682B4"
+                }
+            },
+            "lineStyle": {
+                "show": false
+            },
+            "areaStyle": {
+                "opacity": 0.3
+            }
+        },
+        {
+            "type": "radar",
+            "name": "\u968b\u5510\u6d1b\u9633\u57ce",
+            "data": [
+                [
+                    10,
+                    10,
+                    10,
+                    10,
+                    10,
+                    10,
+                    10
+                ]
+            ],
+            "label": {
+                "show": true,
+                "margin": 8,
+                "richInheritPlainLabel": true,
+                "valueAnimation": false
+            },
+            "selectedMode": false,
+            "zlevel": 0,
+            "z": 2,
+            "itemStyle": {
+                "normal": {
+                    "color": "#8B4513"
+                }
+            },
+            "lineStyle": {
+                "show": false
+            },
+            "areaStyle": {
+                "opacity": 0.3
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "\u4e8c\u91cc\u5934\u590f\u90fd",
+                "\u6c49\u9b4f\u6d1b\u9633\u57ce",
+                "\u968b\u5510\u6d1b\u9633\u57ce"
+            ],
+            "selected": {},
+            "show": true,
+            "bottom": "5%",
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "textStyle": {
+                "fontSize": 14,
+                "richInheritPlainLabel": true
+            },
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10,
+            "triggerEvent": false
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove|click",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "displayTransition": true,
+        "formatter": "{b}\uff1a{c}\u5206",
+        "textStyle": {
+            "fontSize": 14,
+            "richInheritPlainLabel": true
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "radar": [
+        {
+            "indicator": [
+                {
+                    "name": "\u90fd\u57ce\u89c4\u6a21",
+                    "max": 10
+                },
+                {
+                    "name": "\u4e2d\u8f74\u7ebf\u793c\u5236",
+                    "max": 10
+                },
+                {
+                    "name": "\u5bab\u57ce\u89c4\u5236",
+                    "max": 10
+                },
+                {
+                    "name": "\u793c\u5236\u5efa\u7b51\u5b8c\u5907\u5ea6",
+                    "max": 10
+                },
+                {
+                    "name": "\u8def\u7f51\u4e0e\u5e03\u5c40",
+                    "max": 10
+                },
+                {
+                    "name": "\u6c34\u7cfb\u5229\u7528",
+                    "max": 10
+                },
+                {
+                    "name": "\u56fd\u5bb6\u6587\u660e\u7b49\u7ea7",
+                    "max": 10
+                }
+            ],
+            "startAngle": 90,
+            "name": {
+                "textStyle": {
+                    "richInheritPlainLabel": true
+                }
+            },
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "show": false
+                }
+            },
+            "splitArea": {
+                "show": true,
+                "areaStyle": {
+                    "opacity": 0
+                }
+            },
+            "axisLine": {
+                "show": true,
+                "onZero": true,
+                "onZeroAxisIndex": 0
+            }
+        }
+    ],
+    "title": [
+        {
+            "show": true,
+            "text": "\u4e8c\u91cc\u5934\u590f\u90fd&\u6c49\u9b4f\u6d1b\u9633\u57ce&\u968b\u5510\u6d1b\u9633\u57ce\u6587\u660e\u6f14\u8fdb\u7efc\u5408\u8bc4\u4ef7\u96f7\u8fbe\u56fe",
+            "target": "blank",
+            "subtext": "\u6570\u636e\u6765\u6e90\uff1a\u8003\u53e4\u62a5\u544a\u3001\u56fd\u5bb6\u5927\u9057\u5740\u516c\u5f00\u8d44\u6599\u3001\u4e2d\u56fd\u793e\u79d1\u9662\u8003\u53e4\u7814\u7a76\u6240",
+            "subtarget": "blank",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false,
+            "textStyle": {
+                "fontSize": 20,
+                "richInheritPlainLabel": true
+            }
+        }
+    ]
+};
+        chart_b7a457d825dd44919cea8ac6467b7b63.setOption(option_b7a457d825dd44919cea8ac6467b7b63);
+    </script>
+<br/><br/><br/><br/><br/>                <div id="e4240de31d6c48fc9f4af7acf9d7b818" class="chart-container" style="width:1400px; height:700px; "></div>
+    <script>
+        var chart_e4240de31d6c48fc9f4af7acf9d7b818 = echarts.init(
+            document.getElementById('e4240de31d6c48fc9f4af7acf9d7b818'), 'macarons', {renderer: 'canvas', locale: 'ZH'});
+        var option_e4240de31d6c48fc9f4af7acf9d7b818 = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "series": [
+        {
+            "type": "bar",
+            "name": "\u5df2\u63a2\u660e\u5efa\u7b51\u603b\u6570(\u5ea7)",
+            "legendHoverLink": true,
+            "data": [
+                45,
+                112,
+                186
+            ],
+            "realtimeSort": false,
+            "showBackground": false,
+            "stackStrategy": "samesign",
+            "cursor": "pointer",
+            "barWidth": "50%",
+            "barMinHeight": 0,
+            "barCategoryGap": "20%",
+            "barGap": "30%",
+            "large": false,
+            "largeThreshold": 400,
+            "seriesLayoutBy": "column",
+            "datasetIndex": 0,
+            "clip": true,
+            "zlevel": 0,
+            "z": 2,
+            "label": {
+                "show": true,
+                "position": "top",
+                "margin": 8,
+                "formatter": "{c}\u5ea7",
+                "richInheritPlainLabel": true,
+                "valueAnimation": false
+            },
+            "rippleEffect": {
+                "show": true,
+                "brushType": "stroke",
+                "scale": 2.5,
+                "period": 4
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "\u5df2\u63a2\u660e\u5efa\u7b51\u603b\u6570(\u5ea7)"
+            ],
+            "selected": {},
+            "show": true,
+            "top": "bottom",
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10,
+            "triggerEvent": false
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "axis",
+        "triggerOn": "mousemove|click",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "displayTransition": true,
+        "textStyle": {
+            "fontSize": 14,
+            "richInheritPlainLabel": true
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "xAxis": [
+        {
+            "show": true,
+            "scale": false,
+            "nameLocation": "end",
+            "nameGap": 15,
+            "nameTruncate": {},
+            "nameMoveOverlap": true,
+            "inverse": false,
+            "offset": 0,
+            "splitNumber": 5,
+            "minInterval": 0,
+            "silent": false,
+            "triggerEvent": false,
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "show": false
+                }
+            },
+            "animation": true,
+            "animationThreshold": 2000,
+            "animationDuration": 1000,
+            "animationEasing": "cubicOut",
+            "animationDelay": 0,
+            "animationDurationUpdate": 300,
+            "animationEasingUpdate": "cubicOut",
+            "animationDelayUpdate": 0,
+            "data": [
+                "\u4e8c\u91cc\u5934\u590f\u90fd",
+                "\u6c49\u9b4f\u6d1b\u9633\u57ce",
+                "\u968b\u5510\u6d1b\u9633\u57ce"
+            ]
+        }
+    ],
+    "yAxis": [
+        {
+            "name": "\u5efa\u7b51\u6570\u91cf(\u5ea7)",
+            "show": true,
+            "scale": false,
+            "nameLocation": "end",
+            "nameGap": 15,
+            "nameTruncate": {},
+            "nameMoveOverlap": true,
+            "nameTextStyle": {
+                "fontSize": 14,
+                "richInheritPlainLabel": true
+            },
+            "inverse": false,
+            "offset": 0,
+            "splitNumber": 5,
+            "minInterval": 0,
+            "silent": false,
+            "triggerEvent": false,
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "show": false
+                }
+            },
+            "animation": true,
+            "animationThreshold": 2000,
+            "animationDuration": 1000,
+            "animationEasing": "cubicOut",
+            "animationDelay": 0,
+            "animationDurationUpdate": 300,
+            "animationEasingUpdate": "cubicOut",
+            "animationDelayUpdate": 0
+        }
+    ],
+    "color": [
+        "#E67E22"
+    ],
+    "title": [
+        {
+            "show": true,
+            "text": "\u4e8c\u91cc\u5934\u590f\u90fd&\u6c49\u9b4f\u6d1b\u9633\u57ce&\u968b\u5510\u6d1b\u9633\u57ce\u5df2\u63a2\u660e\u5efa\u7b51\u603b\u6570\u5bf9\u6bd4\u67f1\u72b6\u56fe",
+            "target": "blank",
+            "subtext": "\u6570\u636e\u6765\u6e90\uff1a\u4e2d\u56fd\u793e\u79d1\u9662\u8003\u53e4\u7814\u7a76\u6240\u3001\u8003\u53e4\u53d1\u6398\u62a5\u544a",
+            "subtarget": "blank",
+            "left": "center",
+            "top": "3_huaxia_capital%",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false,
+            "textStyle": {
+                "fontSize": 20,
+                "richInheritPlainLabel": true
+            }
+        }
+    ]
+};
+        chart_e4240de31d6c48fc9f4af7acf9d7b818.setOption(option_e4240de31d6c48fc9f4af7acf9d7b818);
+    </script>
+<br/><br/><br/><br/><br/>                <div id="f9d6037e7e024a67ac6973c6293f6874" class="chart-container" style="width:1400px; height:700px; "></div>
+    <script>
+        var chart_f9d6037e7e024a67ac6973c6293f6874 = echarts.init(
+            document.getElementById('f9d6037e7e024a67ac6973c6293f6874'), 'macarons', {renderer: 'canvas', locale: 'ZH'});
+        var option_f9d6037e7e024a67ac6973c6293f6874 = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "series": [
+        {
+            "type": "pie",
+            "name": "\u6750\u6599\u5360\u6bd4",
+            "colorBy": "data",
+            "legendHoverLink": true,
+            "selectedMode": false,
+            "selectedOffset": 10,
+            "clockwise": true,
+            "startAngle": 90,
+            "minAngle": 0,
+            "minShowLabelAngle": 0,
+            "avoidLabelOverlap": true,
+            "stillShowZeroSum": true,
+            "percentPrecision": 2,
+            "showEmptyCircle": true,
+            "emptyCircleStyle": {
+                "color": "lightgray",
+                "borderColor": "#000",
+                "borderWidth": 0,
+                "borderType": "solid",
+                "borderDashOffset": 0,
+                "borderCap": "butt",
+                "borderJoin": "bevel",
+                "borderMiterLimit": 10,
+                "opacity": 1
+            },
+            "data": [
+                {
+                    "name": "\u592f\u571f",
+                    "value": 45
+                },
+                {
+                    "name": "\u6728\u6784",
+                    "value": 25
+                },
+                {
+                    "name": "\u9752\u7816",
+                    "value": 15
+                },
+                {
+                    "name": "\u77f3\u8d28",
+                    "value": 8
+                },
+                {
+                    "name": "\u74e6\u9762",
+                    "value": 7
+                }
+            ],
+            "radius": [
+                "30%",
+                "70%"
+            ],
+            "center": [
+                "50%",
+                "50%"
+            ],
+            "label": {
+                "show": true,
+                "margin": 8,
+                "fontSize": 12,
+                "formatter": "{b}: {d}%",
+                "richInheritPlainLabel": true,
+                "valueAnimation": false
+            },
+            "labelLine": {
+                "show": true,
+                "showAbove": false,
+                "length": 15,
+                "length2": 15,
+                "smooth": false,
+                "minTurnAngle": 90,
+                "maxSurfaceAngle": 90
+            },
+            "rippleEffect": {
+                "show": true,
+                "brushType": "stroke",
+                "scale": 2.5,
+                "period": 4
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "\u592f\u571f",
+                "\u6728\u6784",
+                "\u9752\u7816",
+                "\u77f3\u8d28",
+                "\u74e6\u9762"
+            ],
+            "selected": {},
+            "show": true,
+            "bottom": "5%",
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "textStyle": {
+                "fontSize": 14,
+                "richInheritPlainLabel": true
+            },
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10,
+            "triggerEvent": false
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove|click",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "displayTransition": true,
+        "textStyle": {
+            "fontSize": 14,
+            "richInheritPlainLabel": true
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "title": [
+        {
+            "show": true,
+            "text": "\u4e8c\u91cc\u5934\u590f\u90fd&\u6c49\u9b4f\u6d1b\u9633\u57ce&\u968b\u5510\u6d1b\u9633\u57ce\u901a\u7528\u5efa\u7b51\u6750\u6599\u7ed3\u6784\u5360\u6bd4\u997c\u56fe",
+            "target": "blank",
+            "subtext": "\u6570\u636e\u6765\u6e90\uff1a\u8003\u53e4\u53d1\u6398\u62a5\u544a\u3001\u53e4\u4ee3\u8425\u9020\u5de5\u827a\u53f2\u6599",
+            "subtarget": "blank",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false,
+            "textStyle": {
+                "fontSize": 20,
+                "richInheritPlainLabel": true
+            }
+        }
+    ]
+};
+        chart_f9d6037e7e024a67ac6973c6293f6874.setOption(option_f9d6037e7e024a67ac6973c6293f6874);
+    </script>
+<br/><br/><br/><br/><br/>                <div id="2c606aa92cc04bda9593d33416215212" class="chart-container" style="width:1400px; height:700px; "></div>
+    <script>
+        var chart_2c606aa92cc04bda9593d33416215212 = echarts.init(
+            document.getElementById('2c606aa92cc04bda9593d33416215212'), 'macarons', {renderer: 'canvas', locale: 'ZH'});
+        var option_2c606aa92cc04bda9593d33416215212 = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "series": [
+        {
+            "type": "bar",
+            "name": "\u4e8c\u91cc\u5934\u590f\u90fd",
+            "legendHoverLink": true,
+            "data": [
+                3.0,
+                10.8,
+                300,
+                10,
+                12,
+                2
+            ],
+            "realtimeSort": false,
+            "showBackground": false,
+            "stackStrategy": "samesign",
+            "cursor": "pointer",
+            "barMinHeight": 0,
+            "barCategoryGap": "20%",
+            "barGap": "30%",
+            "large": false,
+            "largeThreshold": 400,
+            "seriesLayoutBy": "column",
+            "datasetIndex": 0,
+            "clip": true,
+            "zlevel": 0,
+            "z": 2,
+            "label": {
+                "show": true,
+                "margin": 8,
+                "richInheritPlainLabel": true,
+                "valueAnimation": false
+            }
+        },
+        {
+            "type": "bar",
+            "name": "\u6c49\u9b4f\u6d1b\u9633\u57ce",
+            "legendHoverLink": true,
+            "data": [
+                75,
+                90,
+                2900,
+                40,
+                20,
+                6
+            ],
+            "realtimeSort": false,
+            "showBackground": false,
+            "stackStrategy": "samesign",
+            "cursor": "pointer",
+            "barMinHeight": 0,
+            "barCategoryGap": "20%",
+            "barGap": "30%",
+            "large": false,
+            "largeThreshold": 400,
+            "seriesLayoutBy": "column",
+            "datasetIndex": 0,
+            "clip": true,
+            "zlevel": 0,
+            "z": 2,
+            "label": {
+                "show": true,
+                "margin": 8,
+                "richInheritPlainLabel": true,
+                "valueAnimation": false
+            }
+        },
+        {
+            "type": "bar",
+            "name": "\u968b\u5510\u6d1b\u9633\u57ce",
+            "legendHoverLink": true,
+            "data": [
+                47,
+                4.2,
+                7300,
+                140,
+                35,
+                11
+            ],
+            "realtimeSort": false,
+            "showBackground": false,
+            "stackStrategy": "samesign",
+            "cursor": "pointer",
+            "barMinHeight": 0,
+            "barCategoryGap": "20%",
+            "barGap": "30%",
+            "large": false,
+            "largeThreshold": 400,
+            "seriesLayoutBy": "column",
+            "datasetIndex": 0,
+            "clip": true,
+            "zlevel": 0,
+            "z": 2,
+            "label": {
+                "show": true,
+                "margin": 8,
+                "richInheritPlainLabel": true,
+                "valueAnimation": false
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "\u4e8c\u91cc\u5934\u590f\u90fd",
+                "\u6c49\u9b4f\u6d1b\u9633\u57ce",
+                "\u968b\u5510\u6d1b\u9633\u57ce"
+            ],
+            "selected": {},
+            "show": true,
+            "left": "75%",
+            "top": "5%",
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10,
+            "triggerEvent": false
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "axis",
+        "triggerOn": "mousemove|click",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "displayTransition": true,
+        "textStyle": {
+            "fontSize": 14,
+            "richInheritPlainLabel": true
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "xAxis": [
+        {
+            "show": true,
+            "scale": false,
+            "nameLocation": "end",
+            "nameGap": 15,
+            "nameTruncate": {},
+            "nameMoveOverlap": true,
+            "axisLabel": {
+                "show": true,
+                "rotate": 15,
+                "margin": 8,
+                "richInheritPlainLabel": true,
+                "valueAnimation": false
+            },
+            "inverse": false,
+            "offset": 0,
+            "splitNumber": 5,
+            "minInterval": 0,
+            "silent": false,
+            "triggerEvent": false,
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "show": false
+                }
+            },
+            "animation": true,
+            "animationThreshold": 2000,
+            "animationDuration": 1000,
+            "animationEasing": "cubicOut",
+            "animationDelay": 0,
+            "animationDurationUpdate": 300,
+            "animationEasingUpdate": "cubicOut",
+            "animationDelayUpdate": 0,
+            "data": [
+                "\u57ce\u5740\u603b\u9762\u79ef(km\u00b2)",
+                "\u5bab\u57ce\u9762\u79ef(\u4e07m\u00b2)",
+                "\u4e2d\u8f74\u7ebf\u957f\u5ea6(m)",
+                "\u4e3b\u5e72\u9053\u8def\u5bbd(m)",
+                "\u5bab\u6bbf\u9057\u8ff9\u6570\u91cf(\u5904)",
+                "\u793c\u5236\u5efa\u7b51\u6570\u91cf(\u5ea7)"
+            ]
+        }
+    ],
+    "yAxis": [
+        {
+            "show": true,
+            "scale": false,
+            "nameLocation": "end",
+            "nameGap": 15,
+            "nameTruncate": {},
+            "nameMoveOverlap": true,
+            "inverse": false,
+            "offset": 0,
+            "splitNumber": 5,
+            "minInterval": 0,
+            "silent": false,
+            "triggerEvent": false,
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "show": false
+                }
+            },
+            "animation": true,
+            "animationThreshold": 2000,
+            "animationDuration": 1000,
+            "animationEasing": "cubicOut",
+            "animationDelay": 0,
+            "animationDurationUpdate": 300,
+            "animationEasingUpdate": "cubicOut",
+            "animationDelayUpdate": 0
+        }
+    ],
+    "color": [
+        "#CD853F",
+        "#4682B4",
+        "#8B4513"
+    ],
+    "title": [
+        {
+            "show": true,
+            "text": "\u4e8c\u91cc\u5934\u590f\u90fd&\u6c49\u9b4f\u6d1b\u9633\u57ce&\u968b\u5510\u6d1b\u9633\u57ce\u5efa\u7b51\u89c4\u6a21\u8be6\u7ec6\u5bf9\u6bd4\u67f1\u72b6\u56fe",
+            "target": "blank",
+            "subtext": "\u6570\u636e\u6765\u6e90\uff1a\u56fd\u5bb6\u6587\u7269\u5c40\u3001\u8003\u53e4\u53d1\u6398\u62a5\u544a\u3001\u56fd\u5bb6\u5927\u9057\u5740\u4fdd\u62a4\u89c4\u5212",
+            "subtarget": "blank",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false,
+            "textStyle": {
+                "fontSize": 20,
+                "richInheritPlainLabel": true
+            }
+        }
+    ],
+    "dataZoom": [
+        {
+            "show": true,
+            "type": "slider",
+            "showDetail": true,
+            "showDataShadow": true,
+            "realtime": true,
+            "start": 20,
+            "end": 80,
+            "orient": "horizontal",
+            "zoomLock": false,
+            "filterMode": "filter"
+        },
+        {
+            "show": true,
+            "type": "inside",
+            "showDetail": true,
+            "showDataShadow": true,
+            "realtime": true,
+            "start": 20,
+            "end": 80,
+            "orient": "horizontal",
+            "zoomLock": false,
+            "filterMode": "filter",
+            "disabled": false,
+            "zoomOnMouseWheel": true,
+            "moveOnMouseMove": true,
+            "moveOnMouseWheel": true,
+            "preventDefaultMouseMove": true
+        }
+    ]
+};
+        chart_2c606aa92cc04bda9593d33416215212.setOption(option_2c606aa92cc04bda9593d33416215212);
+    </script>
+<br/><br/><br/><br/><br/>                <div id="c44906f09ebf4745a9325838d9299490" class="chart-container" style="width:1400px; height:700px; "></div>
+    <script>
+        var chart_c44906f09ebf4745a9325838d9299490 = echarts.init(
+            document.getElementById('c44906f09ebf4745a9325838d9299490'), 'macarons', {renderer: 'canvas', locale: 'ZH'});
+        var option_c44906f09ebf4745a9325838d9299490 = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "series": [
+        {
+            "type": "line",
+            "name": "\u4e8c\u91cc\u5934\u590f\u90fd",
+            "connectNulls": false,
+            "xAxisIndex": 0,
+            "symbolSize": 4,
+            "showSymbol": true,
+            "smooth": true,
+            "clip": true,
+            "step": false,
+            "stackStrategy": "samesign",
+            "data": [
+                [
+                    "\u590f\u4ee3",
+                    38
+                ],
+                [
+                    "\u5546\u4ee3",
+                    6
+                ],
+                [
+                    "\u897f\u5468",
+                    2
+                ],
+                [
+                    "\u4e1c\u6c49",
+                    0
+                ],
+                [
+                    "\u66f9\u9b4f",
+                    0
+                ],
+                [
+                    "\u5317\u9b4f",
+                    0
+                ],
+                [
+                    "\u968b",
+                    0
+                ],
+                [
+                    "\u5510",
+                    0
+                ]
+            ],
+            "hoverAnimation": true,
+            "label": {
+                "show": true,
+                "margin": 8,
+                "richInheritPlainLabel": true,
+                "valueAnimation": false
+            },
+            "logBase": 10,
+            "seriesLayoutBy": "column",
+            "lineStyle": {
+                "show": false
+            },
+            "areaStyle": {
+                "opacity": 0
+            },
+            "zlevel": 0,
+            "z": 0
+        },
+        {
+            "type": "line",
+            "name": "\u6c49\u9b4f\u6d1b\u9633\u57ce",
+            "connectNulls": false,
+            "xAxisIndex": 0,
+            "symbolSize": 4,
+            "showSymbol": true,
+            "smooth": true,
+            "clip": true,
+            "step": false,
+            "stackStrategy": "samesign",
+            "data": [
+                [
+                    "\u590f\u4ee3",
+                    0
+                ],
+                [
+                    "\u5546\u4ee3",
+                    4
+                ],
+                [
+                    "\u897f\u5468",
+                    8
+                ],
+                [
+                    "\u4e1c\u6c49",
+                    26
+                ],
+                [
+                    "\u66f9\u9b4f",
+                    18
+                ],
+                [
+                    "\u5317\u9b4f",
+                    32
+                ],
+                [
+                    "\u968b",
+                    4
+                ],
+                [
+                    "\u5510",
+                    0
+                ]
+            ],
+            "hoverAnimation": true,
+            "label": {
+                "show": true,
+                "margin": 8,
+                "richInheritPlainLabel": true,
+                "valueAnimation": false
+            },
+            "logBase": 10,
+            "seriesLayoutBy": "column",
+            "lineStyle": {
+                "show": false
+            },
+            "areaStyle": {
+                "opacity": 0
+            },
+            "zlevel": 0,
+            "z": 0
+        },
+        {
+            "type": "line",
+            "name": "\u968b\u5510\u6d1b\u9633\u57ce",
+            "connectNulls": false,
+            "xAxisIndex": 0,
+            "symbolSize": 4,
+            "showSymbol": true,
+            "smooth": true,
+            "clip": true,
+            "step": false,
+            "stackStrategy": "samesign",
+            "data": [
+                [
+                    "\u590f\u4ee3",
+                    0
+                ],
+                [
+                    "\u5546\u4ee3",
+                    0
+                ],
+                [
+                    "\u897f\u5468",
+                    0
+                ],
+                [
+                    "\u4e1c\u6c49",
+                    0
+                ],
+                [
+                    "\u66f9\u9b4f",
+                    0
+                ],
+                [
+                    "\u5317\u9b4f",
+                    6
+                ],
+                [
+                    "\u968b",
+                    28
+                ],
+                [
+                    "\u5510",
+                    42
+                ]
+            ],
+            "hoverAnimation": true,
+            "label": {
+                "show": true,
+                "margin": 8,
+                "richInheritPlainLabel": true,
+                "valueAnimation": false
+            },
+            "logBase": 10,
+            "seriesLayoutBy": "column",
+            "lineStyle": {
+                "show": false
+            },
+            "areaStyle": {
+                "opacity": 0
+            },
+            "zlevel": 0,
+            "z": 0
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "\u4e8c\u91cc\u5934\u590f\u90fd",
+                "\u6c49\u9b4f\u6d1b\u9633\u57ce",
+                "\u968b\u5510\u6d1b\u9633\u57ce"
+            ],
+            "selected": {},
+            "show": true,
+            "left": "65%",
+            "top": "5%",
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10,
+            "triggerEvent": false
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "axis",
+        "triggerOn": "mousemove|click",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "displayTransition": true,
+        "textStyle": {
+            "fontSize": 14,
+            "richInheritPlainLabel": true
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "xAxis": [
+        {
+            "show": true,
+            "scale": false,
+            "nameLocation": "end",
+            "nameGap": 15,
+            "nameTruncate": {},
+            "nameMoveOverlap": true,
+            "inverse": false,
+            "offset": 0,
+            "splitNumber": 5,
+            "minInterval": 0,
+            "silent": false,
+            "triggerEvent": false,
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "show": false
+                }
+            },
+            "animation": true,
+            "animationThreshold": 2000,
+            "animationDuration": 1000,
+            "animationEasing": "cubicOut",
+            "animationDelay": 0,
+            "animationDurationUpdate": 300,
+            "animationEasingUpdate": "cubicOut",
+            "animationDelayUpdate": 0,
+            "data": [
+                "\u590f\u4ee3",
+                "\u5546\u4ee3",
+                "\u897f\u5468",
+                "\u4e1c\u6c49",
+                "\u66f9\u9b4f",
+                "\u5317\u9b4f",
+                "\u968b",
+                "\u5510"
+            ]
+        }
+    ],
+    "yAxis": [
+        {
+            "show": true,
+            "scale": false,
+            "nameLocation": "end",
+            "nameGap": 15,
+            "nameTruncate": {},
+            "nameMoveOverlap": true,
+            "inverse": false,
+            "offset": 0,
+            "splitNumber": 5,
+            "minInterval": 0,
+            "silent": false,
+            "triggerEvent": false,
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "show": false
+                }
+            },
+            "animation": true,
+            "animationThreshold": 2000,
+            "animationDuration": 1000,
+            "animationEasing": "cubicOut",
+            "animationDelay": 0,
+            "animationDurationUpdate": 300,
+            "animationEasingUpdate": "cubicOut",
+            "animationDelayUpdate": 0
+        }
+    ],
+    "color": [
+        "#CD853F",
+        "#4682B4",
+        "#8B4513"
+    ],
+    "title": [
+        {
+            "show": true,
+            "text": "\u4e8c\u91cc\u5934\u590f\u90fd&\u6c49\u9b4f\u6d1b\u9633\u57ce&\u968b\u5510\u6d1b\u9633\u57ce\u5386\u4ee3\u8425\u5efa\u9891\u6b21\u66f2\u7ebf\u56fe",
+            "target": "blank",
+            "subtext": "\u6570\u636e\u6765\u6e90\uff1a\u4e2d\u56fd\u793e\u79d1\u9662\u8003\u53e4\u7814\u7a76\u6240\u3001\u8003\u53e4\u53d1\u6398\u62a5\u544a",
+            "subtarget": "blank",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false,
+            "textStyle": {
+                "fontSize": 20,
+                "richInheritPlainLabel": true
+            }
+        }
+    ],
+    "dataZoom": [
+        {
+            "show": true,
+            "type": "slider",
+            "showDetail": true,
+            "showDataShadow": true,
+            "realtime": true,
+            "start": 20,
+            "end": 80,
+            "orient": "horizontal",
+            "zoomLock": false,
+            "filterMode": "filter"
+        },
+        {
+            "show": true,
+            "type": "inside",
+            "showDetail": true,
+            "showDataShadow": true,
+            "realtime": true,
+            "start": 20,
+            "end": 80,
+            "orient": "horizontal",
+            "zoomLock": false,
+            "filterMode": "filter",
+            "disabled": false,
+            "zoomOnMouseWheel": true,
+            "moveOnMouseMove": true,
+            "moveOnMouseWheel": true,
+            "preventDefaultMouseMove": true
+        }
+    ]
+};
+        chart_c44906f09ebf4745a9325838d9299490.setOption(option_c44906f09ebf4745a9325838d9299490);
+    </script>
+<br/><br/><br/><br/><br/>                <div id="9d2f8a27c2b74c8ea4455a8679c67e6e" class="chart-container" style="width:1400px; height:700px; "></div>
+    <script>
+        var chart_9d2f8a27c2b74c8ea4455a8679c67e6e = echarts.init(
+            document.getElementById('9d2f8a27c2b74c8ea4455a8679c67e6e'), 'white', {renderer: 'canvas', locale: 'ZH'});
+        var option_9d2f8a27c2b74c8ea4455a8679c67e6e = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "series": [
+        {
+            "type": "sankey",
+            "name": "\u90fd\u57ce\u5236\u5ea6\u6f14\u8fdb",
+            "data": [
+                {
+                    "name": "\u4e8c\u91cc\u5934\u590f\u90fd"
+                },
+                {
+                    "name": "\u6c49\u9b4f\u6d1b\u9633"
+                },
+                {
+                    "name": "\u968b\u5510\u6d1b\u9633"
+                },
+                {
+                    "name": "\u5355\u4e00\u5bab\u57ce"
+                },
+                {
+                    "name": "\u591a\u91cd\u57ce\u57a3"
+                },
+                {
+                    "name": "\u4e09\u57ce\u683c\u5c40"
+                },
+                {
+                    "name": "\u7b80\u5355\u8f74\u7ebf"
+                },
+                {
+                    "name": "\u5bf9\u79f0\u8f74\u7ebf"
+                },
+                {
+                    "name": "\u5e1d\u56fd\u4e2d\u8f74\u7ebf"
+                },
+                {
+                    "name": "\u793c\u5236\u840c\u82bd"
+                },
+                {
+                    "name": "\u793c\u5236\u5b8c\u5907"
+                },
+                {
+                    "name": "\u91cc\u574a\u793c\u5236\u5dc5\u5cf0"
+                }
+            ],
+            "links": [
+                {
+                    "source": "\u4e8c\u91cc\u5934\u590f\u90fd",
+                    "target": "\u5355\u4e00\u5bab\u57ce",
+                    "value": 1
+                },
+                {
+                    "source": "\u4e8c\u91cc\u5934\u590f\u90fd",
+                    "target": "\u7b80\u5355\u8f74\u7ebf",
+                    "value": 1
+                },
+                {
+                    "source": "\u4e8c\u91cc\u5934\u590f\u90fd",
+                    "target": "\u793c\u5236\u840c\u82bd",
+                    "value": 1
+                },
+                {
+                    "source": "\u5355\u4e00\u5bab\u57ce",
+                    "target": "\u591a\u91cd\u57ce\u57a3",
+                    "value": 1
+                },
+                {
+                    "source": "\u7b80\u5355\u8f74\u7ebf",
+                    "target": "\u5bf9\u79f0\u8f74\u7ebf",
+                    "value": 1
+                },
+                {
+                    "source": "\u793c\u5236\u840c\u82bd",
+                    "target": "\u793c\u5236\u5b8c\u5907",
+                    "value": 1
+                },
+                {
+                    "source": "\u6c49\u9b4f\u6d1b\u9633",
+                    "target": "\u591a\u91cd\u57ce\u57a3",
+                    "value": 1
+                },
+                {
+                    "source": "\u6c49\u9b4f\u6d1b\u9633",
+                    "target": "\u5bf9\u79f0\u8f74\u7ebf",
+                    "value": 1
+                },
+                {
+                    "source": "\u6c49\u9b4f\u6d1b\u9633",
+                    "target": "\u793c\u5236\u5b8c\u5907",
+                    "value": 1
+                },
+                {
+                    "source": "\u591a\u91cd\u57ce\u57a3",
+                    "target": "\u4e09\u57ce\u683c\u5c40",
+                    "value": 1
+                },
+                {
+                    "source": "\u5bf9\u79f0\u8f74\u7ebf",
+                    "target": "\u5e1d\u56fd\u4e2d\u8f74\u7ebf",
+                    "value": 1
+                },
+                {
+                    "source": "\u793c\u5236\u5b8c\u5907",
+                    "target": "\u91cc\u574a\u793c\u5236\u5dc5\u5cf0",
+                    "value": 1
+                },
+                {
+                    "source": "\u968b\u5510\u6d1b\u9633",
+                    "target": "\u4e09\u57ce\u683c\u5c40",
+                    "value": 1
+                },
+                {
+                    "source": "\u968b\u5510\u6d1b\u9633",
+                    "target": "\u5e1d\u56fd\u4e2d\u8f74\u7ebf",
+                    "value": 1
+                },
+                {
+                    "source": "\u968b\u5510\u6d1b\u9633",
+                    "target": "\u91cc\u574a\u793c\u5236\u5dc5\u5cf0",
+                    "value": 1
+                }
+            ],
+            "left": "5%",
+            "top": "5%",
+            "right": "20%",
+            "bottom": "5%",
+            "nodeWidth": 20,
+            "nodeGap": 30,
+            "nodeAlign": "justify",
+            "orient": "horizontal",
+            "draggable": true,
+            "zoom": 1,
+            "roam": false,
+            "label": {
+                "show": true,
+                "margin": 8,
+                "fontSize": 13,
+                "richInheritPlainLabel": true,
+                "valueAnimation": false
+            },
+            "lineStyle": {
+                "show": false,
+                "opacity": 0.5,
+                "curveness": 0.5
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "\u90fd\u57ce\u5236\u5ea6\u6f14\u8fdb"
+            ],
+            "selected": {},
+            "show": true,
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10,
+            "triggerEvent": false
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove|click",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "displayTransition": true,
+        "textStyle": {
+            "fontSize": 14,
+            "richInheritPlainLabel": true
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "title": [
+        {
+            "show": true,
+            "text": "\u4e8c\u91cc\u5934\u590f\u90fd&\u6c49\u9b4f\u6d1b\u9633\u57ce&\u968b\u5510\u6d1b\u9633\u57ce\u5236\u5ea6\u6f14\u8fdb\u6851\u57fa\u56fe",
+            "target": "blank",
+            "subtext": "\u6570\u636e\u6765\u6e90\uff1a\u8003\u53e4\u5b66\u4e0e\u90fd\u57ce\u89c4\u5212\u7814\u7a76\u3001\u56fd\u5bb6\u5927\u9057\u5740\u4fdd\u62a4\u8d44\u6599",
+            "subtarget": "blank",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false,
+            "textStyle": {
+                "fontSize": 20,
+                "richInheritPlainLabel": true
+            }
+        }
+    ]
+};
+        chart_9d2f8a27c2b74c8ea4455a8679c67e6e.setOption(option_9d2f8a27c2b74c8ea4455a8679c67e6e);
+    </script>
+<br/><br/><br/><br/><br/>                <div id="38738cba741743a8933cba6799f12693" class="chart-container" style="width:1400px; height:700px; "></div>
+    <script>
+        var chart_38738cba741743a8933cba6799f12693 = echarts.init(
+            document.getElementById('38738cba741743a8933cba6799f12693'), 'macarons', {renderer: 'canvas', locale: 'ZH'});
+        var option_38738cba741743a8933cba6799f12693 = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "series": [
+        {
+            "type": "bar",
+            "name": "\u5360\u5730\u9762\u79ef(\u4e07\u33a1)",
+            "legendHoverLink": true,
+            "data": [
+                300,
+                750,
+                470
+            ],
+            "realtimeSort": false,
+            "showBackground": false,
+            "stackStrategy": "samesign",
+            "cursor": "pointer",
+            "barMinHeight": 0,
+            "barCategoryGap": "20%",
+            "barGap": "30%",
+            "large": false,
+            "largeThreshold": 400,
+            "seriesLayoutBy": "column",
+            "datasetIndex": 0,
+            "clip": true,
+            "zlevel": 0,
+            "z": 2,
+            "label": {
+                "show": true,
+                "margin": 8,
+                "richInheritPlainLabel": true,
+                "valueAnimation": false
+            }
+        },
+        {
+            "type": "bar",
+            "name": "\u5efa\u7b51\u6570\u91cf(\u5ea7)",
+            "legendHoverLink": true,
+            "data": [
+                45,
+                112,
+                186
+            ],
+            "realtimeSort": false,
+            "showBackground": false,
+            "stackStrategy": "samesign",
+            "cursor": "pointer",
+            "barMinHeight": 0,
+            "barCategoryGap": "20%",
+            "barGap": "30%",
+            "large": false,
+            "largeThreshold": 400,
+            "seriesLayoutBy": "column",
+            "datasetIndex": 0,
+            "clip": true,
+            "zlevel": 0,
+            "z": 2,
+            "label": {
+                "show": true,
+                "margin": 8,
+                "richInheritPlainLabel": true,
+                "valueAnimation": false
+            }
+        },
+        {
+            "type": "bar",
+            "name": "\u5bab\u6bbf\u5b98\u7f72\u6570(\u5ea7)",
+            "legendHoverLink": true,
+            "data": [
+                12,
+                36,
+                58
+            ],
+            "realtimeSort": false,
+            "showBackground": false,
+            "stackStrategy": "samesign",
+            "cursor": "pointer",
+            "barMinHeight": 0,
+            "barCategoryGap": "20%",
+            "barGap": "30%",
+            "large": false,
+            "largeThreshold": 400,
+            "seriesLayoutBy": "column",
+            "datasetIndex": 0,
+            "clip": true,
+            "zlevel": 0,
+            "z": 2,
+            "label": {
+                "show": true,
+                "margin": 8,
+                "richInheritPlainLabel": true,
+                "valueAnimation": false
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "\u5360\u5730\u9762\u79ef(\u4e07\u33a1)",
+                "\u5efa\u7b51\u6570\u91cf(\u5ea7)",
+                "\u5bab\u6bbf\u5b98\u7f72\u6570(\u5ea7)"
+            ],
+            "selected": {},
+            "show": true,
+            "top": "bottom",
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10,
+            "triggerEvent": false
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "axis",
+        "triggerOn": "mousemove|click",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "displayTransition": true,
+        "textStyle": {
+            "fontSize": 14,
+            "richInheritPlainLabel": true
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "xAxis": [
+        {
+            "show": true,
+            "scale": false,
+            "nameLocation": "end",
+            "nameGap": 15,
+            "nameTruncate": {},
+            "nameMoveOverlap": true,
+            "inverse": false,
+            "offset": 0,
+            "splitNumber": 5,
+            "minInterval": 0,
+            "silent": false,
+            "triggerEvent": false,
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "show": false
+                }
+            },
+            "animation": true,
+            "animationThreshold": 2000,
+            "animationDuration": 1000,
+            "animationEasing": "cubicOut",
+            "animationDelay": 0,
+            "animationDurationUpdate": 300,
+            "animationEasingUpdate": "cubicOut",
+            "animationDelayUpdate": 0,
+            "data": [
+                "\u4e8c\u91cc\u5934\u590f\u90fd",
+                "\u6c49\u9b4f\u6d1b\u9633\u57ce",
+                "\u968b\u5510\u6d1b\u9633\u57ce"
+            ]
+        }
+    ],
+    "yAxis": [
+        {
+            "show": true,
+            "scale": false,
+            "nameLocation": "end",
+            "nameGap": 15,
+            "nameTruncate": {},
+            "nameMoveOverlap": true,
+            "inverse": false,
+            "offset": 0,
+            "splitNumber": 5,
+            "minInterval": 0,
+            "silent": false,
+            "triggerEvent": false,
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "show": false
+                }
+            },
+            "animation": true,
+            "animationThreshold": 2000,
+            "animationDuration": 1000,
+            "animationEasing": "cubicOut",
+            "animationDelay": 0,
+            "animationDurationUpdate": 300,
+            "animationEasingUpdate": "cubicOut",
+            "animationDelayUpdate": 0
+        }
+    ],
+    "color": [
+        "#CD853F",
+        "#4682B4",
+        "#8B4513"
+    ],
+    "title": [
+        {
+            "show": true,
+            "text": "\u4e8c\u91cc\u5934\u590f\u90fd&\u6c49\u9b4f\u6d1b\u9633\u57ce&\u968b\u5510\u6d1b\u9633\u57ce\u6838\u5fc3\u89c4\u6a21\u5bf9\u6bd4\u67f1\u72b6\u56fe",
+            "target": "blank",
+            "subtext": "\u6570\u636e\u6765\u6e90\uff1a\u4e2d\u56fd\u793e\u79d1\u9662\u8003\u53e4\u7814\u7a76\u6240\u3001\u8003\u53e4\u53d1\u6398\u62a5\u544a",
+            "subtarget": "blank",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false,
+            "textStyle": {
+                "fontSize": 20,
+                "richInheritPlainLabel": true
+            }
+        }
+    ]
+};
+        chart_38738cba741743a8933cba6799f12693.setOption(option_38738cba741743a8933cba6799f12693);
+    </script>
+<br/><br/><br/><br/><br/>                <div id="e3798347552b421087f18cf20521da65" class="chart-container" style="width:1400px; height:700px; "></div>
+    <script>
+        var chart_e3798347552b421087f18cf20521da65 = echarts.init(
+            document.getElementById('e3798347552b421087f18cf20521da65'), 'macarons', {renderer: 'canvas', locale: 'ZH'});
+        var option_e3798347552b421087f18cf20521da65 = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "series": [
+        {
+            "type": "bar",
+            "name": "\u4e3b\u5e72\u9053\u4e0e\u6865\u6881\u6570",
+            "legendHoverLink": true,
+            "data": [
+                6,
+                14,
+                24
+            ],
+            "realtimeSort": false,
+            "showBackground": false,
+            "stackStrategy": "samesign",
+            "cursor": "pointer",
+            "barMinHeight": 0,
+            "barCategoryGap": "20%",
+            "barGap": "30%",
+            "large": false,
+            "largeThreshold": 400,
+            "seriesLayoutBy": "column",
+            "datasetIndex": 0,
+            "clip": true,
+            "zlevel": 0,
+            "z": 2,
+            "label": {
+                "show": true,
+                "margin": 8,
+                "richInheritPlainLabel": true,
+                "valueAnimation": false
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "\u4e3b\u5e72\u9053\u4e0e\u6865\u6881\u6570"
+            ],
+            "selected": {},
+            "show": true,
+            "top": "bottom",
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10,
+            "triggerEvent": false
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "axis",
+        "triggerOn": "mousemove|click",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "displayTransition": true,
+        "textStyle": {
+            "fontSize": 14,
+            "richInheritPlainLabel": true
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "xAxis": [
+        {
+            "show": true,
+            "scale": false,
+            "nameLocation": "end",
+            "nameGap": 15,
+            "nameTruncate": {},
+            "nameMoveOverlap": true,
+            "inverse": false,
+            "offset": 0,
+            "splitNumber": 5,
+            "minInterval": 0,
+            "silent": false,
+            "triggerEvent": false,
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "show": false
+                }
+            },
+            "animation": true,
+            "animationThreshold": 2000,
+            "animationDuration": 1000,
+            "animationEasing": "cubicOut",
+            "animationDelay": 0,
+            "animationDurationUpdate": 300,
+            "animationEasingUpdate": "cubicOut",
+            "animationDelayUpdate": 0,
+            "data": [
+                "\u4e8c\u91cc\u5934\u590f\u90fd",
+                "\u6c49\u9b4f\u6d1b\u9633\u57ce",
+                "\u968b\u5510\u6d1b\u9633\u57ce"
+            ]
+        }
+    ],
+    "yAxis": [
+        {
+            "show": true,
+            "scale": false,
+            "nameLocation": "end",
+            "nameGap": 15,
+            "nameTruncate": {},
+            "nameMoveOverlap": true,
+            "inverse": false,
+            "offset": 0,
+            "splitNumber": 5,
+            "minInterval": 0,
+            "silent": false,
+            "triggerEvent": false,
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "show": false
+                }
+            },
+            "animation": true,
+            "animationThreshold": 2000,
+            "animationDuration": 1000,
+            "animationEasing": "cubicOut",
+            "animationDelay": 0,
+            "animationDurationUpdate": 300,
+            "animationEasingUpdate": "cubicOut",
+            "animationDelayUpdate": 0
+        }
+    ],
+    "color": [
+        "#6A5ACD"
+    ],
+    "title": [
+        {
+            "show": true,
+            "text": "\u4e8c\u91cc\u5934\u590f\u90fd&\u6c49\u9b4f\u6d1b\u9633\u57ce&\u968b\u5510\u6d1b\u9633\u57ce\u9053\u8def\u6865\u6881\u8bbe\u65bd\u5bf9\u6bd4\u67f1\u72b6\u56fe",
+            "target": "blank",
+            "subtext": "\u6570\u636e\u6765\u6e90\uff1a\u8003\u53e4\u53d1\u6398\u62a5\u544a\u3001\u53e4\u4ee3\u90fd\u57ce\u4ea4\u901a\u5efa\u7b51\u7814\u7a76",
+            "subtarget": "blank",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false,
+            "textStyle": {
+                "fontSize": 20,
+                "richInheritPlainLabel": true
+            }
+        }
+    ]
+};
+        chart_e3798347552b421087f18cf20521da65.setOption(option_e3798347552b421087f18cf20521da65);
+    </script>
+<br/><br/><br/><br/><br/>                <div id="7deccb845f4a48b183af3616c5803f24" class="chart-container" style="width:1400px; height:700px; "></div>
+    <script>
+        var chart_7deccb845f4a48b183af3616c5803f24 = echarts.init(
+            document.getElementById('7deccb845f4a48b183af3616c5803f24'), 'macarons', {renderer: 'canvas', locale: 'ZH'});
+        var option_7deccb845f4a48b183af3616c5803f24 = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "series": [
+        {
+            "type": "pie",
+            "name": "\u4e8c\u91cc\u5934\u590f\u90fd",
+            "colorBy": "data",
+            "legendHoverLink": true,
+            "selectedMode": false,
+            "selectedOffset": 10,
+            "clockwise": true,
+            "startAngle": 90,
+            "minAngle": 0,
+            "minShowLabelAngle": 0,
+            "avoidLabelOverlap": true,
+            "stillShowZeroSum": true,
+            "percentPrecision": 2,
+            "showEmptyCircle": true,
+            "emptyCircleStyle": {
+                "color": "lightgray",
+                "borderColor": "#000",
+                "borderWidth": 0,
+                "borderType": "solid",
+                "borderDashOffset": 0,
+                "borderCap": "butt",
+                "borderJoin": "bevel",
+                "borderMiterLimit": 10,
+                "opacity": 1
+            },
+            "data": [
+                {
+                    "name": "\u5bab\u6bbf\u533a",
+                    "value": 12
+                },
+                {
+                    "name": "\u5b98\u7f72\u533a",
+                    "value": 8
+                },
+                {
+                    "name": "\u5c45\u6c11\u533a",
+                    "value": 15
+                },
+                {
+                    "name": "\u4f5c\u574a\u533a",
+                    "value": 7
+                },
+                {
+                    "name": "\u9053\u8def\u6865\u6881",
+                    "value": 3
+                }
+            ],
+            "radius": [
+                "30%",
+                "50%"
+            ],
+            "center": [
+                "20%",
+                "50%"
+            ],
+            "label": {
+                "show": true,
+                "margin": 8,
+                "formatter": "{b}: {d}%",
+                "richInheritPlainLabel": true,
+                "valueAnimation": false
+            },
+            "labelLine": {
+                "show": true,
+                "showAbove": false,
+                "length": 15,
+                "length2": 15,
+                "smooth": false,
+                "minTurnAngle": 90,
+                "maxSurfaceAngle": 90
+            }
+        },
+        {
+            "type": "pie",
+            "name": "\u6c49\u9b4f\u6d1b\u9633\u57ce",
+            "colorBy": "data",
+            "legendHoverLink": true,
+            "selectedMode": false,
+            "selectedOffset": 10,
+            "clockwise": true,
+            "startAngle": 90,
+            "minAngle": 0,
+            "minShowLabelAngle": 0,
+            "avoidLabelOverlap": true,
+            "stillShowZeroSum": true,
+            "percentPrecision": 2,
+            "showEmptyCircle": true,
+            "emptyCircleStyle": {
+                "color": "lightgray",
+                "borderColor": "#000",
+                "borderWidth": 0,
+                "borderType": "solid",
+                "borderDashOffset": 0,
+                "borderCap": "butt",
+                "borderJoin": "bevel",
+                "borderMiterLimit": 10,
+                "opacity": 1
+            },
+            "data": [
+                {
+                    "name": "\u5bab\u6bbf\u533a",
+                    "value": 36
+                },
+                {
+                    "name": "\u5b98\u7f72\u533a",
+                    "value": 22
+                },
+                {
+                    "name": "\u5c45\u6c11\u533a",
+                    "value": 34
+                },
+                {
+                    "name": "\u4f5c\u574a\u533a",
+                    "value": 12
+                },
+                {
+                    "name": "\u9053\u8def\u6865\u6881",
+                    "value": 8
+                }
+            ],
+            "radius": [
+                "30%",
+                "50%"
+            ],
+            "center": [
+                "50%",
+                "50%"
+            ],
+            "label": {
+                "show": true,
+                "margin": 8,
+                "formatter": "{b}: {d}%",
+                "richInheritPlainLabel": true,
+                "valueAnimation": false
+            },
+            "labelLine": {
+                "show": true,
+                "showAbove": false,
+                "length": 15,
+                "length2": 15,
+                "smooth": false,
+                "minTurnAngle": 90,
+                "maxSurfaceAngle": 90
+            }
+        },
+        {
+            "type": "pie",
+            "name": "\u968b\u5510\u6d1b\u9633\u57ce",
+            "colorBy": "data",
+            "legendHoverLink": true,
+            "selectedMode": false,
+            "selectedOffset": 10,
+            "clockwise": true,
+            "startAngle": 90,
+            "minAngle": 0,
+            "minShowLabelAngle": 0,
+            "avoidLabelOverlap": true,
+            "stillShowZeroSum": true,
+            "percentPrecision": 2,
+            "showEmptyCircle": true,
+            "emptyCircleStyle": {
+                "color": "lightgray",
+                "borderColor": "#000",
+                "borderWidth": 0,
+                "borderType": "solid",
+                "borderDashOffset": 0,
+                "borderCap": "butt",
+                "borderJoin": "bevel",
+                "borderMiterLimit": 10,
+                "opacity": 1
+            },
+            "data": [
+                {
+                    "name": "\u5bab\u6bbf\u533a",
+                    "value": 58
+                },
+                {
+                    "name": "\u5b98\u7f72\u533a",
+                    "value": 34
+                },
+                {
+                    "name": "\u5c45\u6c11\u533a",
+                    "value": 62
+                },
+                {
+                    "name": "\u4f5c\u574a\u533a",
+                    "value": 18
+                },
+                {
+                    "name": "\u9053\u8def\u6865\u6881",
+                    "value": 14
+                }
+            ],
+            "radius": [
+                "30%",
+                "50%"
+            ],
+            "center": [
+                "80%",
+                "50%"
+            ],
+            "label": {
+                "show": true,
+                "margin": 8,
+                "formatter": "{b}: {d}%",
+                "richInheritPlainLabel": true,
+                "valueAnimation": false
+            },
+            "labelLine": {
+                "show": true,
+                "showAbove": false,
+                "length": 15,
+                "length2": 15,
+                "smooth": false,
+                "minTurnAngle": 90,
+                "maxSurfaceAngle": 90
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "\u5bab\u6bbf\u533a",
+                "\u5b98\u7f72\u533a",
+                "\u5c45\u6c11\u533a",
+                "\u4f5c\u574a\u533a",
+                "\u9053\u8def\u6865\u6881"
+            ],
+            "selected": {},
+            "show": true,
+            "left": "center",
+            "bottom": "3_huaxia_capital%",
+            "orient": "horizontal",
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "textStyle": {
+                "fontSize": 14,
+                "richInheritPlainLabel": true
+            },
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10,
+            "triggerEvent": false
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove|click",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "displayTransition": true,
+        "formatter": "{a}<br/>{b}\uff1a{c}\u5904",
+        "textStyle": {
+            "fontSize": 14,
+            "richInheritPlainLabel": true
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "title": [
+        {
+            "show": true,
+            "text": "\u4e8c\u91cc\u5934\u590f\u90fd&\u6c49\u9b4f\u6d1b\u9633\u57ce&\u968b\u5510\u6d1b\u9633\u57ce\u529f\u80fd\u5206\u533a\u4e09\u73af\u5f62\u5bf9\u6bd4\u56fe",
+            "target": "blank",
+            "subtext": "\u6570\u636e\u6765\u6e90\uff1a\u8003\u53e4\u53d1\u6398\u62a5\u544a\u3001\u53e4\u4ee3\u90fd\u57ce\u89c4\u5212\u53f2\u6599\n\u5de6\uff1a\u4e8c\u91cc\u5934\u590f\u90fd | \u4e2d\uff1a\u6c49\u9b4f\u6d1b\u9633\u57ce | \u53f3\uff1a\u968b\u5510\u6d1b\u9633\u57ce",
+            "subtarget": "blank",
+            "left": "center",
+            "top": "3_huaxia_capital%",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false,
+            "textStyle": {
+                "fontSize": 20,
+                "richInheritPlainLabel": true
+            }
+        }
+    ]
+};
+        chart_7deccb845f4a48b183af3616c5803f24.setOption(option_7deccb845f4a48b183af3616c5803f24);
+    </script>
+<br/><br/><br/><br/><br/>    </div>
+    <script>
+            $('#b7a457d825dd44919cea8ac6467b7b63').resizable().draggable().css('border-style', 'dashed').css('border-width', '1px');$("#b7a457d825dd44919cea8ac6467b7b63>div:nth-child(1)").width("100%").height("100%");
+            new ResizeSensor(jQuery('#b7a457d825dd44919cea8ac6467b7b63'), function() { chart_b7a457d825dd44919cea8ac6467b7b63.resize()});
+            $('#e4240de31d6c48fc9f4af7acf9d7b818').resizable().draggable().css('border-style', 'dashed').css('border-width', '1px');$("#e4240de31d6c48fc9f4af7acf9d7b818>div:nth-child(1)").width("100%").height("100%");
+            new ResizeSensor(jQuery('#e4240de31d6c48fc9f4af7acf9d7b818'), function() { chart_e4240de31d6c48fc9f4af7acf9d7b818.resize()});
+            $('#f9d6037e7e024a67ac6973c6293f6874').resizable().draggable().css('border-style', 'dashed').css('border-width', '1px');$("#f9d6037e7e024a67ac6973c6293f6874>div:nth-child(1)").width("100%").height("100%");
+            new ResizeSensor(jQuery('#f9d6037e7e024a67ac6973c6293f6874'), function() { chart_f9d6037e7e024a67ac6973c6293f6874.resize()});
+            $('#2c606aa92cc04bda9593d33416215212').resizable().draggable().css('border-style', 'dashed').css('border-width', '1px');$("#2c606aa92cc04bda9593d33416215212>div:nth-child(1)").width("100%").height("100%");
+            new ResizeSensor(jQuery('#2c606aa92cc04bda9593d33416215212'), function() { chart_2c606aa92cc04bda9593d33416215212.resize()});
+            $('#c44906f09ebf4745a9325838d9299490').resizable().draggable().css('border-style', 'dashed').css('border-width', '1px');$("#c44906f09ebf4745a9325838d9299490>div:nth-child(1)").width("100%").height("100%");
+            new ResizeSensor(jQuery('#c44906f09ebf4745a9325838d9299490'), function() { chart_c44906f09ebf4745a9325838d9299490.resize()});
+            $('#9d2f8a27c2b74c8ea4455a8679c67e6e').resizable().draggable().css('border-style', 'dashed').css('border-width', '1px');$("#9d2f8a27c2b74c8ea4455a8679c67e6e>div:nth-child(1)").width("100%").height("100%");
+            new ResizeSensor(jQuery('#9d2f8a27c2b74c8ea4455a8679c67e6e'), function() { chart_9d2f8a27c2b74c8ea4455a8679c67e6e.resize()});
+            $('#38738cba741743a8933cba6799f12693').resizable().draggable().css('border-style', 'dashed').css('border-width', '1px');$("#38738cba741743a8933cba6799f12693>div:nth-child(1)").width("100%").height("100%");
+            new ResizeSensor(jQuery('#38738cba741743a8933cba6799f12693'), function() { chart_38738cba741743a8933cba6799f12693.resize()});
+            $('#e3798347552b421087f18cf20521da65').resizable().draggable().css('border-style', 'dashed').css('border-width', '1px');$("#e3798347552b421087f18cf20521da65>div:nth-child(1)").width("100%").height("100%");
+            new ResizeSensor(jQuery('#e3798347552b421087f18cf20521da65'), function() { chart_e3798347552b421087f18cf20521da65.resize()});
+            $('#7deccb845f4a48b183af3616c5803f24').resizable().draggable().css('border-style', 'dashed').css('border-width', '1px');$("#7deccb845f4a48b183af3616c5803f24>div:nth-child(1)").width("100%").height("100%");
+            new ResizeSensor(jQuery('#7deccb845f4a48b183af3616c5803f24'), function() { chart_7deccb845f4a48b183af3616c5803f24.resize()});
+            var charts_id = ['b7a457d825dd44919cea8ac6467b7b63','e4240de31d6c48fc9f4af7acf9d7b818','f9d6037e7e024a67ac6973c6293f6874','2c606aa92cc04bda9593d33416215212','c44906f09ebf4745a9325838d9299490','9d2f8a27c2b74c8ea4455a8679c67e6e','38738cba741743a8933cba6799f12693','e3798347552b421087f18cf20521da65','7deccb845f4a48b183af3616c5803f24'];
+function downloadCfg () {
+    const fileName = 'chart_config.json'
+    let downLink = document.createElement('a')
+    downLink.download = fileName
+
+    let result = []
+    for(let i=0; i<charts_id.length; i++) {
+        chart = $('#'+charts_id[i])
+        result.push({
+            cid: charts_id[i],
+            width: chart.css("width"),
+            height: chart.css("height"),
+            top: chart.offset().top + "px",
+            left: chart.offset().left + "px"
+        })
+    }
+
+    let blob = new Blob([JSON.stringify(result)])
+    downLink.href = URL.createObjectURL(blob)
+    document.body.appendChild(downLink)
+    downLink.click()
+    document.body.removeChild(downLink)
+}
+    </script>
+</body>
+</html>
